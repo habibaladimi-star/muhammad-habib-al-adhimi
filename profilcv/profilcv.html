@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Interaktif - M. Habib Al Adhimi</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif;}
+    body {background: linear-gradient(135deg, #0d1b2a, #1b263b); color: #e0e1dd; min-height: 100vh;}
+    .container {max-width: 900px; margin: 40px auto; background: rgba(255,255,255,0.05); padding: 30px; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.3);}
+    header {display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #415a77; padding-bottom: 15px; margin-bottom: 25px;}
+    header h1 {font-size: 28px; color: #00b4d8;}
+    .info {text-align: right;}
+    .info p {margin: 4px 0;}
+    section {margin-bottom: 30px;}
+    h2 {color: #00b4d8; border-left: 4px solid #00b4d8; padding-left: 10px; margin-bottom: 12px;}
+    ul {list-style: none; margin-left: 10px;}
+    ul li {margin-bottom: 8px; line-height: 1.6;}
+    .skills, .languages {display: flex; flex-wrap: wrap; gap: 10px;}
+    .tag {background: rgba(255,255,255,0.1); padding: 8px 14px; border-radius: 10px;}
+    footer {text-align: center; font-size: 13px; color: #778da9; margin-top: 30px;}
+    .tab-buttons {display: flex; gap: 10px; margin-bottom: 15px;}
+    .tab-btn {background: transparent; border: 1px solid #00b4d8; color: #00b4d8; padding: 8px 16px; border-radius: 8px; cursor: pointer; transition: 0.3s;}
+    .tab-btn.active, .tab-btn:hover {background: #00b4d8; color: #0d1b2a;}
+    .tab-content {display: none;}
+    .tab-content.active {display: block;}
+    .contact-btn {display: inline-block; margin-top: 10px; background: #00b4d8; color: #0d1b2a; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>M. Habib Al Adhimi</h1>
+        <p>Kota Semarang</p>
+      </div>
+      <div class="info">
+        <p>📧 habibaladimi@gmail.com</p>
+        <p>📱 0823 2424 2869</p>
+      </div>
+    </header>
+
+    <div class="tab-buttons">
+      <button class="tab-btn active" data-target="profil">Profil</button>
+      <button class="tab-btn" data-target="pengalaman">Pengalaman</button>
+      <button class="tab-btn" data-target="pendidikan">Pendidikan</button>
+      <button class="tab-btn" data-target="keahlian">Keahlian</button>
+      <button class="tab-btn" data-target="kontak">Kontak</button>
+    </div>
+
+    <section id="profil" class="tab-content active">
+      <h2>Tujuan Karier</h2>
+      <p>Saya ingin memulai karier sebagai staf Data Entry untuk berkontribusi dalam pengelolaan data secara teliti dan efisien. Saya juga berkomitmen untuk terus mengembangkan kemampuan analisis data guna melangkah menuju posisi Data Analyst di masa depan.</p>
+    </section>
+
+    <section id="pengalaman" class="tab-content">
+      <h2>Pengalaman Kerja</h2>
+      <ul>
+        <li><b>Staff CPC</b> — PT Andalan Artha Lestari (Apr 2023 – Agu 2024)<br>Mengelola proses penghitungan dan verifikasi uang tunai secara akurat sesuai prosedur perusahaan.</li>
+        <li><b>Service Crew</b> — PT Pandawa Nasional Food (Mr.K) (Agu 2024 – Apr 2025)<br>Melayani pelanggan dengan ramah, memastikan ketepatan pesanan, dan menjaga standar kebersihan area kerja.</li>
+        <li><b>Staff CPC (Kembali)</b> — PT Andalan Artha Lestari (Apr 2025 – Sekarang)<br>Mengawasi dan memastikan keamanan serta efisiensi dalam proses pengelolaan kas besar dan pelaporan keuangan.</li>
+      </ul>
+    </section>
+
+    <section id="pendidikan" class="tab-content">
+      <h2>Pendidikan</h2>
+      <ul>
+        <li><b>Universitas STEKOM</b> — Sistem Informasi (2024 – Sekarang)</li>
+        <li><b>SMK Al Qur’an dan Dakwah Alam</b> — Agribisnis Perikanan (2017 – 2021)</li>
+      </ul>
+      <h2>Organisasi & Prestasi</h2>
+      <ul>
+        <li>Ketua PMR — SMK Al Qur’an dan Dakwah Alam</li>
+        <li>Hafidz Al-Qur’an</li>
+      </ul>
+    </section>
+
+    <section id="keahlian" class="tab-content">
+      <h2>Keahlian</h2>
+      <div class="skills">
+        <div class="tag">Microsoft Excel</div>
+        <div class="tag">Input & Analisis Data</div>
+        <div class="tag">Dasar Pemrograman (Python, JavaScript)</div>
+        <div class="tag">Komunikasi Efektif</div>
+        <div class="tag">Manajemen Waktu</div>
+        <div class="tag">Kerja Tim</div>
+      </div>
+      <h2 style="margin-top:20px;">Bahasa</h2>
+      <div class="languages">
+        <div class="tag">Bahasa Inggris</div>
+        <div class="tag">Bahasa Arab</div>
+      </div>
+    </section>
+
+    <section id="kontak" class="tab-content">
+      <h2>Hubungi Saya</h2>
+      <p>Jika tertarik bekerja sama, silakan hubungi saya melalui email atau telepon berikut:</p>
+      <p>📧 <b>habibaladimi@gmail.com</b></p>
+      <p>📱 <b>0823 2424 2869</b></p>
+      <a href="mailto:habibaladimi@gmail.com" class="contact-btn">Kirim Email</a>
+    </section>
+
+    <footer>
+      © 2025 M. Habib Al Adhimi — CV Interaktif | Dibuat dengan HTML + JavaScript
+    </footer>
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+
+    tabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        tabs.forEach(b => b.classList.remove('active'));
+        contents.forEach(c => c.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.target).classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
